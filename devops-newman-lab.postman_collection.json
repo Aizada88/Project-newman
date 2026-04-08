@@ -1,0 +1,35 @@
+{
+  "info": {
+    "_postman_id": "0d37ae11-c5ef-4531-99b4-9f6aeb6eb5db",
+    "name": "devops-newman-lab",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53793500",
+    "_collection_link": "https://go.postman.co/collection/53793500-0d37ae11-c5ef-4531-99b4-9f6aeb6eb5db?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get Users",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "get users",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "create user",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
